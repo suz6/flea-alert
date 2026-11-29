@@ -981,5 +981,29 @@
   "found_at": 1795555071.1184292,
   "notified": true,
   "ekey": null
+ },
+ "3c895a87a7": {
+  "label": "ok",
+  "title": "제1회 당근 플리마켓",
+  "url": "https://blog.naver.com/peridot173/224488419283",
+  "source": "다음 블로그",
+  "date": "2026-11-23",
+  "name": "제1회 당근 플리마켓",
+  "summary": "서울 송파구 풍납종합사회복지관에서 열리는 제1회 당근 플리마켓 개인 판매자 모집",
+  "region": "서울",
+  "place": "풍납종합사회복지관 4층 소강당",
+  "event_date": "2027-01-08",
+  "deadline": "2026-12-21",
+  "fee": "15,000원",
+  "apply_link": "https://docs.google.com/forms/d/e/1FAIpQLSfG-475wi5HIIoZW0lPiKGoYKJMIQ6PmugH4GWDZX-72iIfIw/viewform?usp=header",
+  "seller": "개인가능",
+  "used_goods": "가능",
+  "item_note": "식품, 도매상품, 훼손품, 전기안전인증 없는 전자제품 불가",
+  "resident_area": "",
+  "snippet": "",
+  "llm": true,
+  "found_at": 1795961866.720484,
+  "notified": true,
+  "ekey": "제1회당근플리마켓|2027-01-08"
  }
 }
