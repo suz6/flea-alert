@@ -981,5 +981,29 @@
   "found_at": 1796649469.2795448,
   "notified": true,
   "ekey": null
+ },
+ "ce3c5e5bd9": {
+  "label": "ok",
+  "title": "카부토, 12월 12일 ‘카부토 플리마켓 2026’ 개최, 셀러 15명 추가 모집",
+  "url": "https://blog.naver.com/thebikem/224507194147",
+  "source": "다음 블로그",
+  "date": "2026-12-07",
+  "name": "카부토 플리마켓 2026",
+  "summary": "자전거·러닝·모터사이클 애장품 등을 나누는 바자회 형식의 플리마켓 셀러 추가 모집",
+  "region": "서울",
+  "place": "서울 마포구 WOOMUL",
+  "event_date": "2026-12-12",
+  "deadline": "",
+  "fee": "5만원",
+  "apply_link": "https://docs.google.com/forms/d/e/1FAIpQLSesnkPUDGvo-YsUPXET0kgTWCFQv5zgyTnpqv8FtwIIh3Iu_A/viewform?usp=header",
+  "seller": "개인가능",
+  "used_goods": "가능",
+  "item_note": "라이딩, 러닝, 스포츠 용품 및 개인 애장품 등",
+  "resident_area": "",
+  "snippet": "",
+  "llm": true,
+  "found_at": 1796707078.0115232,
+  "notified": true,
+  "ekey": "카부토플리마켓2026|2026-12-12"
  }
 }
