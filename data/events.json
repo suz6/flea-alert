@@ -1005,5 +1005,29 @@
   "found_at": 1797506265.4277844,
   "notified": true,
   "ekey": null
+ },
+ "6c628dd08b": {
+  "label": "ok",
+  "title": "2026년 12월 21일 마켓셀러 모집 전국 정리 (서울·경기·인천·부산·경북)",
+  "url": "https://happysode.tistory.com/84",
+  "source": "다음 블로그",
+  "date": "2026-12-21",
+  "name": "마켓셀러 모음",
+  "summary": "2026년 12월 21일 기준 서울 및 수도권 크리스마스 및 연말 마켓 셀러 모집 정보 모음",
+  "region": "서울",
+  "place": "서울 및 수도권 일대",
+  "event_date": "2026-12-21",
+  "deadline": "2026-12-21",
+  "fee": "",
+  "apply_link": "https://app.flitunion.com/recruitments/b7dc1669-ae7d-490f-9ecc-41968e30e5b5",
+  "seller": "개인가능",
+  "used_goods": "가능",
+  "item_note": "일부 장터는 품목 제한 있음",
+  "resident_area": "",
+  "snippet": "",
+  "llm": true,
+  "found_at": 1797826675.4722288,
+  "notified": true,
+  "ekey": "마켓셀러모음|2026-12-21"
  }
 }
